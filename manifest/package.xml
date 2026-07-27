@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+	<types>
+		<members>Account.Assigned_BDE__c</members>
+		<members>Account.BDE_Assigned__c</members>
+		<members>Contact.Assigned_BDE__c</members>
+		<members>Lead.Assigned_BDE__c</members>
+		<members>User.Is_BDE__c</members>
+		<name>CustomField</name>
+	</types>
+	<types>
+		<members>Assign_BDE</members>
+		<name>Flow</name>
+	</types>
+	<types>
+		<members>Assign_BDE</members>
+		<name>FlowDefinition</name>
+	</types>
+	<types>
+		<members>uLab BDE</members>
+		<name>Profile</name>
+	</types>
+	<types>
+		<members>Business_Development_Executive</members>
+		<name>Role</name>
+	</types>
+	<types>
+		<members>Account</members>
+		<name>SharingRules</name>
+	</types>
+	<version>67.0</version>
+</Package>
